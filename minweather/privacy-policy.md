@@ -4,7 +4,7 @@ title: MinWeather Privacy Policy
 
 # MinWeather Privacy Policy
 
-**Effective date:** 13 December 2026
+**Effective date:** 31 December 2026
 
 This privacy policy explains how the MinWeather Android app ("the app"), developed by Mindy Hsu ("I", "me"), handles your information. MinWeather is a weather app that shows current conditions and a 5-day forecast for your current location or for a city you search for.
 
@@ -12,7 +12,7 @@ This privacy policy explains how the MinWeather Android app ("the app"), develop
 
 - MinWeather does not require an account and does not ask for your name, email address or any other personal details.
 - If you allow location access, your approximate device location is used only to fetch weather for where you are.
-- Weather and the places you recently viewed are saved on your device, so the app can show them straight away and without a connection. They are not sent to me.
+- Weather, the places you recently viewed and the place you choose for the widget are saved on your device, so the app can show them straight away and without a connection. They are not sent to me.
 - If the app crashes or hits an unexpected error, a crash report is sent to Firebase Crashlytics so I can fix the problem. Crash reports do not include your location or what you search for.
 - I do not run my own servers, and I do not sell or share your data for advertising.
 - The app contains no ads and does not track how you use it.
@@ -32,6 +32,12 @@ Location access is optional. The app only accesses your location with your conse
 When you search for a city, the text you type is sent to OpenWeatherMap's geocoding service to find matching places. The text you type is not saved.
 
 When you open the weather for a place, that place (its name and coordinates) is saved on your device as a recently viewed place, so you can open it again quickly.
+
+### Home screen widget
+
+If you add the widget, you choose the place it shows. That place (its name and coordinates) is saved on your device, and is also added to your recently viewed places.
+
+To keep the widget up to date, the app sends the coordinates of that place to OpenWeatherMap, including in the background when you are not using the app. This uses only the place you chose, never your device's location. Background updates stop when you remove the last widget.
 
 ### Crash reports
 
@@ -64,6 +70,7 @@ The app saves the following on your device:
 
 - **Weather** for the places you view, so it can be shown straight away and when you are offline. Weather saved more than 7 days ago is deleted the next time the app updates the weather.
 - **Up to 5 recently viewed places** (name and coordinates). When you view a new place, the oldest one is removed.
+- **The place you choose for the widget** (name and coordinates). It is deleted when you remove the last widget.
 
 This data stays on your device and is not sent to me. If Android backup is turned on, Android may include it in the backup to your Google account, as it does for other apps. You can delete it at any time in Settings > Apps > MinWeather > Storage > Clear storage, or by uninstalling the app.
 
